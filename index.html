@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+
+    <script src="libs/gsap/gsap.min.js" defer></script>
+    <script src="libs/gsap/ScrollTrigger.min.js" defer></script>
+    <script src="libs/gsap/ScrollSmoother.min.js" defer></script>
+
+    <script src="js/app.js" defer></script>
+    <title>Mitos y Leyendas de Latinoamérica</title>
+</head>
+<body>
+<div class="wrapper">
+    <nav class="floating-navbar">
+        <div class="navbar-brand">
+            <i class="bx bx-ghost"></i>
+            <span>Mitos LATAM</span>
+        </div>
+        <div class="navbar-links">
+            <a href="#inicio" class="navbar-link">
+                <i class="bx bx-home-smile"></i>
+                <span>Inicio</span>
+            </a>
+            <a href="#leyendas" class="navbar-link">
+                <i class="bx bx-book-open"></i>
+                <span>Leyendas</span>
+            </a>
+            <a href="#guardianes" class="navbar-link">
+                <i class="bx bx-map-alt"></i>
+                <span>Regiones</span>
+            </a>
+            <a href="#galeria" class="navbar-link">
+                <i class="bx bx-photo-album"></i>
+                <span>Galería</span>
+            </a>
+        </div>
+        <button class="navbar-cta">
+            <i class="bx bx-headphone"></i>
+            <span>Escuchanos</span>
+        </button>
+        <button class="navbar-toggle" aria-label="Toggle menu">
+            <i class="bx bx-menu"></i>
+        </button>
+    </nav>
+
+    <div class="content">
+        <header class="main-header" id="inicio">
+            <div class="layers">
+                <div class="layer__header">
+                    <div class="layers__caption">Ruge el viento, hablan los espíritus</div>
+                    <div class="layers__title">Mitos y Leyendas</div>
+                </div>
+                <p class="layers__subtitle">Un recorrido sensorial por el imaginario de Latinoamérica</p>
+                <div class="layer layers__base" style="background-image: url(img/layer-base.png)"></div>
+                <div class="layer layers__middle" style="background-image: url(img/layer-middle.png)"></div>
+                <div class="layer layers__front" style="background-image: url(img/layer-front.png)"></div>
+            </div>
+        </header>
+
+        <section class="parallax-section" id="leyendas" style="--bg:url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1400&q=80')">
+            <div class="section__inner">
+                <div class="section__label">Leyendas que susurran</div>
+                <h2>Historias que viajan de fogata en fogata</h2>
+                <p>Explora los relatos que han traspasado generaciones y continúan despertando respeto y curiosidad.</p>
+                <div class="legend-grid">
+                    <article class="legend-card" data-legend="llorona">
+                        <div class="legend-card__specter" style="background-image: url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80')"></div>
+                        <div class="legend-card__content">
+                            <div class="legend-card__icon"><i class="bx bx-water"></i></div>
+                            <h3>La Llorona</h3>
+                            <p>El lamento que recorre ríos y calles al caer la noche, recordando el peso del remordimiento.</p>
+                            <span class="tag">México · Centroamérica</span>
+                        </div>
+                    </article>
+                    <article class="legend-card" data-legend="silbon">
+                        <div class="legend-card__specter" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80')"></div>
+                        <div class="legend-card__content">
+                            <div class="legend-card__icon"><i class="bx bx-wind"></i></div>
+                            <h3>El Silbón</h3>
+                            <p>Un silbido agudo anuncia al alma errante que carga los huesos de su padre como penitencia eterna.</p>
+                            <span class="tag">Venezuela · Llanos</span>
+                        </div>
+                    </article>
+                    <article class="legend-card" data-legend="nahual">
+                        <div class="legend-card__specter" style="background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80')"></div>
+                        <div class="legend-card__content">
+                            <div class="legend-card__icon"><i class="bx bx-leaf"></i></div>
+                            <h3>El Nahual</h3>
+                            <p>Guardianes que cambian de piel para custodiar el equilibrio entre lo humano y lo natural.</p>
+                            <span class="tag">Pueblos Mayas</span>
+                        </div>
+                    </article>
+                    <article class="legend-card" data-legend="chonchon">
+                        <div class="legend-card__specter" style="background-image: url('https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=800&q=80')"></div>
+                        <div class="legend-card__content">
+                            <div class="legend-card__icon"><i class="bx bx-moon"></i></div>
+                            <h3>El Chonchón</h3>
+                            <p>La cabeza alada que anuncia mal augurio, volando entre ranchos con su grito escalofriante.</p>
+                            <span class="tag">Chile · Cono Sur</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="parallax-section alt" id="guardianes" style="--bg:url('https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1400&q=80')">
+            <div class="section__inner wide">
+                <div class="section__label">Territorio vivo</div>
+                <h2>Regiones donde lo sagrado respira</h2>
+                <div class="region-cards">
+                    <article class="region-card" data-region="selva">
+                        <img src="https://images.unsplash.com/photo-1482784160316-6eb046863ece?auto=format&fit=crop&w=1200&q=80" alt="Selva amazónica">
+                        <div class="region-card__body">
+                            <h3>Selva Amazónica</h3>
+                            <p>Chamanes, dantas y ríos infinitos donde los espíritus custodian cada sendero.</p>
+                        </div>
+                    </article>
+                    <article class="region-card" data-region="cordillera">
+                        <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1200&q=80" alt="Andes">
+                        <div class="region-card__body">
+                            <h3>Cordillera Andina</h3>
+                            <p>Montañas donde habitan apus y cóndores que velan por las comunidades del altiplano.</p>
+                        </div>
+                    </article>
+                    <article class="region-card" data-region="caribe">
+                        <img src="https://images.unsplash.com/photo-1476610182048-b716b8518aae?auto=format&fit=crop&w=1200&q=80" alt="Caribe">
+                        <div class="region-card__body">
+                            <h3>Caribe Místico</h3>
+                            <p>Islas y costas donde el mar guarda historias de piratas, ceibas y deidades del agua.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery" id="galeria">
+            <div class="gallery__header">
+                <div class="section__label">Galería inmersiva</div>
+                <h2>Escucha, observa, siente</h2>
+                <p>Desliza entre escenas icónicas y deja que el parallax acompañe cada revelación.</p>
+            </div>
+            <div class="gallery__container">
+                <div class="gallery-track">
+                    <div class="gallery-card" data-theme="forest">
+                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="Bosque nebuloso">
+                        <div class="gallery-card__overlay">
+                            <span class="tag">Bosques</span>
+                            <p>Guardianes silenciosos entre bruma y raíces.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-card" data-theme="ruins">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80" alt="Ruinas">
+                        <div class="gallery-card__overlay">
+                            <span class="tag">Ruinas</span>
+                            <p>Piedras que resguardan códices y plegarias.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-card" data-theme="fire">
+                        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80" alt="Fuego">
+                        <div class="gallery-card__overlay">
+                            <span class="tag">Fuego</span>
+                            <p>El círculo sagrado donde las voces se juntan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer__content">
+                <div class="brand footer-brand">
+                    <i class="bx bx-ghost"></i>
+                    <span>Mitos LATAM</span>
+                </div>
+                <p>Proyecto visual inspirado en los relatos que atraviesan fronteras y generaciones.</p>
+                <div class="social">
+                    <a href="#"><i class="bx bxl-spotify"></i></a>
+                    <a href="#"><i class="bx bxl-youtube"></i></a>
+                    <a href="#"><i class="bx bxl-instagram"></i></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</div>
+</body>
+</html>
